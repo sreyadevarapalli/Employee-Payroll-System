@@ -1,0 +1,1 @@
+Application resources can be placed here later (icons, logos, configuration files, etc.).
